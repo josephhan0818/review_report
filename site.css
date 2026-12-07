@@ -1642,26 +1642,32 @@ button, input {
     width: 100%;
   }
   .directory-table tr {
-    padding: 18px 16px;
+    padding: 22px 18px;
     border-top: 1px solid var(--line);
   }
   .directory-table tr:first-child {
     border-top: 0;
   }
   .directory-table td {
-    padding: 8px 0;
+    padding: 10px 0;
     border: 0;
   }
   .directory-table td::before {
     content: attr(data-label);
     display: block;
-    font-size: 0.72rem;
+    font-size: 0.74rem;
     font-weight: 600;
+    letter-spacing: 0.03em;
     color: var(--muted);
-    margin-bottom: 4px;
+    margin-bottom: 6px;
   }
   .dir-actions {
     min-width: 0;
+    gap: 10px;
+  }
+  .dir-link-secondary {
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 }
 
@@ -1669,59 +1675,400 @@ button, input {
   :root {
     --gutter: 20px;
   }
+  html {
+    scroll-padding-top: 112px;
+  }
+  body {
+    line-height: 1.85;
+  }
+  h2 {
+    font-size: clamp(1.5rem, 6.2vw, 1.9rem);
+    line-height: 1.38;
+  }
+  .section {
+    padding-block: 44px;
+  }
+
+  /* Header: clean two-row bar on mobile so links never collide with logo */
   .bar {
-    gap: 10px 14px;
-    padding-block: 11px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-block: 0;
+  }
+  .brand {
+    padding-block: 12px;
+    gap: 10px;
+  }
+  .brand-mark {
+    width: 30px;
+    height: 30px;
   }
   .brand-name {
-    font-size: 0.92rem;
-  }
-  .brand-line {
-    font-size: clamp(1.65rem, 7.6vw, 2.4rem);
-    margin-bottom: 14px;
+    font-size: 0.96rem;
   }
   .site-nav {
-    gap: 2px 14px;
-    font-size: 0.8rem;
+    width: 100%;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding-block: 6px;
+    border-top: 1px solid var(--line);
+    font-size: 0.84rem;
+  }
+  .site-nav a {
+    padding-block: 8px;
   }
   .language-switch {
+    border-left: 1px solid var(--line);
     padding-left: 12px;
   }
+
+  /* Homepage Masthead */
   .masthead {
     grid-template-columns: 1fr;
-    gap: 28px;
-    padding-block: 32px 36px;
+    gap: 32px;
+    padding-block: 32px 44px;
+  }
+  .brand-line {
+    font-size: clamp(1.75rem, 8.2vw, 2.4rem);
+    margin-bottom: 14px;
+  }
+  .theme-line {
+    font-size: clamp(1.38rem, 5.8vw, 1.75rem);
+    line-height: 1.46;
+  }
+  .masthead-lead {
+    margin: 18px 0 24px;
+    font-size: 0.96rem;
+    line-height: 1.85;
+    max-width: none;
+  }
+  .masthead-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .masthead-actions .button {
+    width: 100%;
+    padding-inline: 12px;
+    font-size: 0.88rem;
+  }
+  .hero-stats {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 24px;
+    padding-top: 16px;
+    font-size: 0.82rem;
+    line-height: 1.6;
+  }
+  .hero-stats li + li::before {
+    display: none;
   }
   .banner-film {
     justify-self: center;
-    max-width: 260px;
+    max-width: 290px;
   }
+
+  /* Directory controls: full-width switcher, horizontal swipeable filter rail, 16px search input */
+  .section-heading {
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .section-sub {
+    font-size: 0.9rem;
+    line-height: 1.75;
+  }
+  .view-toggle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .view-btn {
+    min-height: 42px;
+    font-size: 0.86rem;
+  }
+  .directory-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .filter-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 8px;
+    padding-bottom: 2px;
+  }
+  .filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .filter-pill {
+    flex-shrink: 0;
+    min-height: 40px;
+    padding: 0 14px;
+    font-size: 0.84rem;
+  }
+  .search-box {
+    max-width: none;
+    width: 100%;
+    flex: none;
+  }
+  .search-box input {
+    min-height: 44px;
+    font-size: 1rem;
+  }
+  .directory-status {
+    margin-bottom: 22px;
+  }
+
+  /* Homepage Cards: generous breathing room & clear card dividers */
   .talent-grid {
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 36px;
+  }
+  .talent-card {
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--line);
+  }
+  .talent-card:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  .talent-body {
+    padding-top: 16px;
+  }
+  .talent-card h3 {
+    font-size: 1.24rem;
+    line-height: 1.5;
+  }
+  .talent-credit {
+    margin-top: 12px;
+    gap: 4px 10px;
+    font-size: 0.86rem;
+  }
+  .tag-list {
+    margin-top: 14px;
+    gap: 8px;
+  }
+  .tag-list li {
+    padding: 3px 10px;
+    font-size: 0.78rem;
+  }
+  .card-cta {
+    padding-top: 16px;
+    font-size: 0.88rem;
+  }
+
+  /* Story, Join & Footer */
+  .project-story {
+    gap: 28px;
+  }
+  .story-copy p,
+  .join-lead {
+    font-size: 0.96rem;
+    line-height: 1.9;
+  }
+  .join-header {
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  .host-card {
+    padding: 18px;
+    gap: 16px;
+  }
+  .host-photo {
+    width: 68px;
+    height: 68px;
+  }
+  .host-actions {
+    gap: 8px 12px;
   }
   .join-paths,
   .matching-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
+  .join-card,
+  .matching-card {
+    padding: 22px 20px;
+  }
+  .site-footer {
+    padding-block: 36px;
+  }
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .footer-links {
+    gap: 12px 20px;
+    font-size: 0.86rem;
+  }
+
+  /* Interview Pages */
   .feature-lead {
     grid-template-columns: 1fr;
-    padding: 24px var(--gutter) 32px;
+    padding: 24px var(--gutter) 40px;
+    gap: 28px;
+  }
+  .feature-lead.is-cinema {
+    gap: 28px;
+    padding-bottom: 44px;
+  }
+  .breadcrumb {
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+  .feature-heading h1,
+  .feature-lead.is-cinema .feature-heading h1 {
+    font-size: clamp(1.6rem, 6.6vw, 2.15rem);
+    line-height: 1.38;
+    max-width: none;
+  }
+  .byline {
+    margin-top: 14px;
+  }
+  .quick-facts {
+    margin-top: 20px;
+    padding: 18px 16px;
+    gap: 14px;
+  }
+  .quick-facts > div + div {
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+  .quick-facts dd {
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+  .feature-shortcuts {
+    margin-top: 20px;
+    gap: 8px 18px;
+    font-size: 0.88rem;
+  }
+  .feature-shortcuts a {
+    padding-block: 6px;
   }
   .feature-photo-wrap {
     justify-self: center;
-    max-width: 280px;
+    max-width: 290px;
   }
+  .video-stage-bar {
+    gap: 8px 16px;
+    margin-bottom: 12px;
+  }
+  .video-caption {
+    font-size: 0.84rem;
+    line-height: 1.75;
+  }
+
+  /* Ten Q&As: airy vertical spacing & readable line height */
+  .feature-story {
+    gap: 28px;
+  }
+  .qa-list li {
+    padding: 26px 0;
+  }
+  .qa-list h3 {
+    font-size: 1.04rem;
+    line-height: 1.6;
+  }
+  .qa-list p {
+    margin-top: 14px;
+    font-size: 0.98rem;
+    line-height: 1.95;
+  }
+  .qa-pullquote blockquote {
+    padding: 20px 18px;
+  }
+  .qa-pullquote blockquote p {
+    font-size: 1.15rem;
+    line-height: 1.68;
+  }
+
+  /* About Interviewee: stack portrait above bio so text gets full readable width */
   .profile-intro {
-    grid-template-columns: 100px minmax(0, 1fr);
+    grid-template-columns: 1fr;
     gap: 16px;
+  }
+  .profile-intro .portrait-large {
+    width: 132px;
+    height: 132px;
+  }
+  .profile-bio p {
+    font-size: 0.96rem;
+    line-height: 1.85;
+  }
+  .profile-links ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* Case Comparison */
+  .compare-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .compare-buttons button {
+    width: 100%;
+    min-height: 42px;
   }
   .compare-stage {
     aspect-ratio: 1;
   }
+  .comparison-note {
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+
+  /* Related Interviews: clean single-column horizontal cards on mobile so titles never wrap into 6 cramped lines */
   .episodes {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px 14px;
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .related-card {
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    column-gap: 16px;
+    align-content: start;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+  }
+  .episodes li:last-child .related-card {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  .related-thumb {
+    grid-row: 1 / span 3;
+    width: 96px;
+  }
+  .episodes .eyebrow {
+    margin: 0 0 6px;
+    font-size: 0.78rem;
+    line-height: 1.45;
+  }
+  .episodes h3 {
+    font-size: 1.04rem;
+    line-height: 1.5;
+  }
+  .related-org {
+    margin-top: 6px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .host-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .masthead-actions {
+    grid-template-columns: 1fr;
   }
 }
 
