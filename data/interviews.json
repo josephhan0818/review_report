@@ -52,11 +52,26 @@
         "colAction": "訪談與聯絡"
       },
       "categories": [
-        { "id": "all", "label": "全部" },
-        { "id": "material-product", "label": "產品與材料設計" },
-        { "id": "circular-hub", "label": "循環創業場域" },
-        { "id": "network", "label": "國際產業網絡" },
-        { "id": "repair-education", "label": "修復與互動設計" }
+        {
+          "id": "all",
+          "label": "全部"
+        },
+        {
+          "id": "material-product",
+          "label": "產品與材料設計"
+        },
+        {
+          "id": "circular-hub",
+          "label": "循環創業場域"
+        },
+        {
+          "id": "network",
+          "label": "國際產業網絡"
+        },
+        {
+          "id": "repair-education",
+          "label": "修復與互動設計"
+        }
       ],
       "story": {
         "heading": "計畫緣起",
@@ -168,11 +183,26 @@
         "colAction": "Interview & Contact"
       },
       "categories": [
-        { "id": "all", "label": "All" },
-        { "id": "material-product", "label": "Materials & Product" },
-        { "id": "circular-hub", "label": "Circular Hub" },
-        { "id": "network", "label": "Industry Network" },
-        { "id": "repair-education", "label": "Repair & Interactive" }
+        {
+          "id": "all",
+          "label": "All"
+        },
+        {
+          "id": "material-product",
+          "label": "Materials & Product"
+        },
+        {
+          "id": "circular-hub",
+          "label": "Circular Hub"
+        },
+        {
+          "id": "network",
+          "label": "Industry Network"
+        },
+        {
+          "id": "repair-education",
+          "label": "Repair & Interactive"
+        }
       ],
       "story": {
         "heading": "The project",
@@ -279,21 +309,55 @@
         "eyebrow": "Better Future Factory · 循環產品設計、工程與升級再造",
         "headline": "舊獎盃怎麼變成新獎盃？Casper van der Meer 的材料設計方法",
         "metaDescription": "專訪鹿特丹永續設計工作室 Better Future Factory 共同創辦人 Casper van der Meer，從廢棄塑膠與再生獎盃談材料設計、AI 落地與台荷製造合作。",
-        "tags": ["再生塑膠", "產品工程", "企業獎盃"],
+        "tags": [
+          "再生塑膠",
+          "產品工程",
+          "企業獎盃"
+        ],
         "taiwanFitShort": "永續產品開發、再生材料應用與台灣製造端協作",
         "pullQuote": "我們常從材料出發，研究它適合做什麼，也會提前想像產品用完後，各種材料會流向哪裡、能否回到下一個循環。",
         "videoAria": "Casper van der Meer（Better Future Factory）一分鐘訪談精華",
         "qa": [
-          ["你能簡單介紹 Better Future Factory 嗎？", "我是共同創辦人之一。除了 Better Future Factory，我們也經營 Upstream Trophies，為企業和運動市場製作獎盃。這段創業故事可以追溯到 2012 年的 Lowlands 音樂節。"],
-          ["當初為什麼創立工作室？", "我們兩群朋友為音樂節合作，想讓大家重新看待塑膠的價值。我們設想讓觀眾帶著用過的啤酒杯來，再利用 3D 列印把它們變成新產品。"],
-          ["你們現在的核心目標是什麼？", "工作室一直關注永續與塑膠。塑膠有許多不同的特性，可以有很多用途。我們想讓它成為能反覆使用的產品，延長它的使用時間。"],
-          ["從創業到現在，你觀察到什麼變化？", "早期我們比較常聽到「搖籃到搖籃」或「藍色經濟」等說法。後來「循環經濟」逐漸普及，相關詞彙和背後的觀念都在演變。"],
-          ["客戶通常帶著什麼問題來找你們？", "要看客戶的產業。以包裝為例，他們可能希望更新整個包裝系列，讓它更容易回收、降低環境影響，或評估紙材能否取代部分塑膠。"],
-          ["你們與一般設計工作室有什麼差異？", "我們常從材料出發，研究它適合做什麼，也會提前想像產品用完後，各種材料會流向哪裡、能否回到下一個循環。"],
-          ["AI 如何影響你們的工作？", "有些客戶會拿 AI 生成的圖片來詢問能不能做。早期圖片裡常有難以製造的效果，後來愈來愈接近實際可做的東西。我們仍需要判斷哪些構想能落地。"],
-          ["你會給想投入永續設計的年輕人什麼建議？", "保持與生產現場的連結。了解產品怎麼做出來，練習測試與改良，這些能力能讓設計更接近實際需求。"],
-          ["為什麼選擇進駐 BlueCity？", "很重要的一點是這裡的網絡。同一棟建築裡有不同背景的團隊，彼此會交流，也有機會一起做專案。"],
-          ["你想探索哪些和台灣合作的機會？", "永續產品與製造都值得交流。台灣在生產方面有很好的經驗，台灣設計師也可能帶來和荷蘭設計師不同的觀點。"]
+          [
+            "你能簡單介紹 Better Future Factory 嗎？",
+            "我是共同創辦人之一。除了 Better Future Factory，我們也經營 Upstream Trophies，為企業和運動市場製作獎盃。這段創業故事可以追溯到 2012 年的 Lowlands 音樂節。"
+          ],
+          [
+            "當初為什麼創立工作室？",
+            "我們兩群朋友為音樂節合作，想讓大家重新看待塑膠的價值。我們設想讓觀眾帶著用過的啤酒杯來，再利用 3D 列印把它們變成新產品。"
+          ],
+          [
+            "你們現在的核心目標是什麼？",
+            "工作室一直關注永續與塑膠。塑膠有許多不同的特性，可以有很多用途。我們想讓它成為能反覆使用的產品，延長它的使用時間。"
+          ],
+          [
+            "從創業到現在，你觀察到什麼變化？",
+            "早期我們比較常聽到「搖籃到搖籃」或「藍色經濟」等說法。後來「循環經濟」逐漸普及，相關詞彙和背後的觀念都在演變。"
+          ],
+          [
+            "客戶通常帶著什麼問題來找你們？",
+            "要看客戶的產業。以包裝為例，他們可能希望更新整個包裝系列，讓它更容易回收、降低環境影響，或評估紙材能否取代部分塑膠。"
+          ],
+          [
+            "你們與一般設計工作室有什麼差異？",
+            "我們常從材料出發，研究它適合做什麼，也會提前想像產品用完後，各種材料會流向哪裡、能否回到下一個循環。"
+          ],
+          [
+            "AI 如何影響你們的工作？",
+            "有些客戶會拿 AI 生成的圖片來詢問能不能做。早期圖片裡常有難以製造的效果，後來愈來愈接近實際可做的東西。我們仍需要判斷哪些構想能落地。"
+          ],
+          [
+            "你會給想投入永續設計的年輕人什麼建議？",
+            "保持與生產現場的連結。了解產品怎麼做出來，練習測試與改良，這些能力能讓設計更接近實際需求。"
+          ],
+          [
+            "為什麼選擇進駐 BlueCity？",
+            "很重要的一點是這裡的網絡。同一棟建築裡有不同背景的團隊，彼此會交流，也有機會一起做專案。"
+          ],
+          [
+            "你想探索哪些和台灣合作的機會？",
+            "永續產品與製造都值得交流。台灣在生產方面有很好的經驗，台灣設計師也可能帶來和荷蘭設計師不同的觀點。"
+          ]
         ],
         "people": [
           {
@@ -307,8 +371,14 @@
         "expertise": "永續產品設計、材料測試、原型與生產工程。",
         "collaboration": "適合尋找再生材料應用、企業獎盃或從概念到製造協作的品牌與製造團隊。",
         "links": [
-          { "label": "工作室與團隊官網", "url": "https://betterfuturefactory.com/studio/" },
-          { "label": "info@betterfuturefactory.com", "url": "mailto:info@betterfuturefactory.com" }
+          {
+            "label": "工作室與團隊官網",
+            "url": "https://betterfuturefactory.com/studio/"
+          },
+          {
+            "label": "info@betterfuturefactory.com",
+            "url": "mailto:info@betterfuturefactory.com"
+          }
         ],
         "case": {
           "title": "Circular Awards 2020",
@@ -332,21 +402,55 @@
         "eyebrow": "Better Future Factory · Circular product design, engineering and upcycling",
         "headline": "From old trophies to new ones: how Casper van der Meer designs with existing materials",
         "metaDescription": "Interview with Casper van der Meer, co-founder and CEO of Rotterdam studio Better Future Factory, on recycled plastics, engineering feasibility, and Taiwan collaboration.",
-        "tags": ["Recycled Plastics", "Engineering", "Upcycled Awards"],
+        "tags": [
+          "Recycled Plastics",
+          "Engineering",
+          "Upcycled Awards"
+        ],
         "taiwanFitShort": "Sustainable product development & manufacturing collaboration with Taiwan",
         "pullQuote": "We often start with the material and ask what it can do. We also think ahead about where each material will go after use and how it might enter another loop.",
         "videoAria": "Casper van der Meer (Better Future Factory) — one-minute interview highlights",
         "qa": [
-          ["Could you introduce Better Future Factory?", "I’m one of the co-founders. We also run Upstream Trophies, which makes awards for business and sports. Our story goes back to the Lowlands music festival in 2012."],
-          ["What led you to start the studio?", "Two groups of friends worked together at a festival to change how people saw the value of plastic. We imagined visitors bringing in used beer cups and having them turned into new products through 3D printing."],
-          ["What is the studio’s core goal today?", "Our focus has always been sustainability and plastics. Plastics have many useful properties. We want to turn them into products that can be used again and again."],
-          ["What has changed since you started?", "Early on, we heard more about ideas such as cradle-to-cradle and the blue economy. The term circular economy became more common later, and the language and ideas around it have evolved."],
-          ["What problems do clients usually bring you?", "It depends on their industry. A packaging client might want to make a range easier to recycle, reduce its impact, or see whether paper could replace some of the plastic."],
-          ["What sets you apart from a conventional design studio?", "We often start with the material and ask what it can do. We also think ahead about where each material will go after use and how it might enter another loop."],
-          ["How is AI affecting your work?", "Some clients bring AI-generated images and ask if we can make them. Early images often showed effects we couldn’t produce. They’re getting closer to what can be made, but we still have to assess feasibility."],
-          ["What advice would you give young people entering sustainable design?", "Stay close to production. Learn how things are made, and practice testing and improving them. Those skills help bring design closer to what people actually need."],
-          ["Why did you choose to work from BlueCity?", "The network was a big reason. Teams with different backgrounds share the building, exchange ideas and have opportunities to work together."],
-          ["What kinds of collaboration would you explore with Taiwan?", "Both sustainable products and production interest me. Taiwan has strong manufacturing experience, and Taiwanese designers can bring perspectives that differ from those we encounter in the Netherlands."]
+          [
+            "Could you introduce Better Future Factory?",
+            "I’m one of the co-founders. We also run Upstream Trophies, which makes awards for business and sports. Our story goes back to the Lowlands music festival in 2012."
+          ],
+          [
+            "What led you to start the studio?",
+            "Two groups of friends worked together at a festival to change how people saw the value of plastic. We imagined visitors bringing in used beer cups and having them turned into new products through 3D printing."
+          ],
+          [
+            "What is the studio’s core goal today?",
+            "Our focus has always been sustainability and plastics. Plastics have many useful properties. We want to turn them into products that can be used again and again."
+          ],
+          [
+            "What has changed since you started?",
+            "Early on, we heard more about ideas such as cradle-to-cradle and the blue economy. The term circular economy became more common later, and the language and ideas around it have evolved."
+          ],
+          [
+            "What problems do clients usually bring you?",
+            "It depends on their industry. A packaging client might want to make a range easier to recycle, reduce its impact, or see whether paper could replace some of the plastic."
+          ],
+          [
+            "What sets you apart from a conventional design studio?",
+            "We often start with the material and ask what it can do. We also think ahead about where each material will go after use and how it might enter another loop."
+          ],
+          [
+            "How is AI affecting your work?",
+            "Some clients bring AI-generated images and ask if we can make them. Early images often showed effects we couldn’t produce. They’re getting closer to what can be made, but we still have to assess feasibility."
+          ],
+          [
+            "What advice would you give young people entering sustainable design?",
+            "Stay close to production. Learn how things are made, and practice testing and improving them. Those skills help bring design closer to what people actually need."
+          ],
+          [
+            "Why did you choose to work from BlueCity?",
+            "The network was a big reason. Teams with different backgrounds share the building, exchange ideas and have opportunities to work together."
+          ],
+          [
+            "What kinds of collaboration would you explore with Taiwan?",
+            "Both sustainable products and production interest me. Taiwan has strong manufacturing experience, and Taiwanese designers can bring perspectives that differ from those we encounter in the Netherlands."
+          ]
         ],
         "people": [
           {
@@ -360,8 +464,14 @@
         "expertise": "Sustainable product design, material testing, prototyping and production engineering.",
         "collaboration": "For brands and manufacturers seeking recycled material applications, awards or concept-to-production collaboration.",
         "links": [
-          { "label": "Studio and team website", "url": "https://betterfuturefactory.com/studio/" },
-          { "label": "info@betterfuturefactory.com", "url": "mailto:info@betterfuturefactory.com" }
+          {
+            "label": "Studio and team website",
+            "url": "https://betterfuturefactory.com/studio/"
+          },
+          {
+            "label": "info@betterfuturefactory.com",
+            "url": "mailto:info@betterfuturefactory.com"
+          }
         ],
         "case": {
           "title": "Circular Awards 2020",
@@ -408,21 +518,55 @@
         "eyebrow": "Tijn van Orsouw · 家具、室內空間與材料再利用",
         "headline": "讓舊材料決定新作品的形狀：Tijn van Orsouw 的設計練習",
         "metaDescription": "專訪荷蘭產品設計師 Tijn van Orsouw，從 Second Chance 舊木椅再生、企業工業零件再利用，談與台灣射出成型及小批量製造的合作可能。",
-        "tags": ["家具再生", "工業餘料", "燈具原型"],
+        "tags": [
+          "家具再生",
+          "工業餘料",
+          "燈具原型"
+        ],
         "taiwanFitShort": "射出成型、小批量零件製造與企業餘料再設計",
         "pullQuote": "很多形狀和物件早已存在，不一定需要從零開始。我相信，好的設計來自手與思考之間的良好連結。",
         "videoAria": "Tijn van Orsouw 一分鐘訪談精華",
         "qa": [
-          ["能簡單介紹你的工作室與設計理念嗎？", "我的早期設計關注動態，以及人如何與作品互動。我希望透過設計帶來新的體驗，多數作品從本身帶有故事的既有材料出發，讓材料、物件與形狀以新的方式組合，產生新的功能與空間互動。"],
-          ["你如何開始一件永續設計？", "有時是一種材料或形狀引起我的興趣，有時是企業帶著需求來找我。我的強項是用既有物件創造新東西：先觀察材料與形狀的特性，再思考如何改造，或加入少量設計，賦予它們新的功能。"],
-          ["可以介紹 Second Chance 系列，以及你正在開發的作品嗎？", "我們從幾乎壞掉的舊木椅取下仍可使用的車削木構件，重新塑形，做成有新用途的物件。除了鏡子，我們也在開發櫃子，並嘗試把這些木桿連結成燈具，讓它們像藤蔓一樣沿著櫃體生長。"],
-          ["企業會把舊材料交給你，請你做成新產品嗎？", "會。有一間企業請我們再利用機器上的舊零件。我們研究能否把它們堆疊成收納用品，或將較小的版本做成三明治盒等物件。重點是重新看見材料的價值，找出適合它的用途，而不是直接把它當作廢棄物。"],
-          ["想投入永續設計、成立自己工作室的年輕人，應該注意什麼？", "看看周遭的產業，找出你能提出新解法的問題；也看看有哪些有意思的材料。很多形狀和物件早已存在，不一定需要從零開始，可以思考如何把既有材料與物件放進不同的情境或空間。"],
-          ["年輕設計師需要具備哪些能力？", "一些基本的動手能力很重要，例如做紙板模型、畫草圖，以及用鋸切等工具處理材料。我相信，好的設計來自手與思考之間的良好連結。"],
-          ["從設計到製作都在工作室完成嗎？什麼時候會尋求外部協作？", "很多構件由我在工作室製作，但也會使用外部加工，例如金屬雷射切割、粉體塗裝或家具塗裝。當產量變大，例如一款燈需要製作上千件時，我會考慮批量訂購零件，再帶回工作室組裝。"],
-          ["如果與台灣合作，你最有興趣的是什麼？也能介紹這次的合作作品嗎？", "我會想到射出成型等製造技術，以及製作新物件或零件的可能性。我認為台灣在製造、較小批量及討論製作方式上，有值得合作的機會。這次我們設計了一個帶有護身符意涵的圖騰物件：可以組裝、翅膀會動，也能用束帶固定在自行車上。"],
-          ["你怎麼看 AI？會在設計工作中使用它嗎？", "我把 AI 看作需要善用的新工具，但人的思考、創意與手作仍是設計的重要部分。我有時會用 AI，把紙板模型換成不同材質的視覺效果，幫助客戶想像成品。它能協助呈現印象，卻不能代替我們發展真正的設計，或把椅子實際製造出來。"],
-          ["最後，有什麼話想對台灣的年輕人說？", "享受動手做的過程，創造新的事物。看看自己如何能對他人有所幫助，找到身為設計師的價值，並好好運用這份價值。"]
+          [
+            "能簡單介紹你的工作室與設計理念嗎？",
+            "我的早期設計關注動態，以及人如何與作品互動。我希望透過設計帶來新的體驗，多數作品從本身帶有故事的既有材料出發，讓材料、物件與形狀以新的方式組合，產生新的功能與空間互動。"
+          ],
+          [
+            "你如何開始一件永續設計？",
+            "有時是一種材料或形狀引起我的興趣，有時是企業帶著需求來找我。我的強項是用既有物件創造新東西：先觀察材料與形狀的特性，再思考如何改造，或加入少量設計，賦予它們新的功能。"
+          ],
+          [
+            "可以介紹 Second Chance 系列，以及你正在開發的作品嗎？",
+            "我們從幾乎壞掉的舊木椅取下仍可使用的車削木構件，重新塑形，做成有新用途的物件。除了鏡子，我們也在開發櫃子，並嘗試把這些木桿連結成燈具，讓它們像藤蔓一樣沿著櫃體生長。"
+          ],
+          [
+            "企業會把舊材料交給你，請你做成新產品嗎？",
+            "會。有一間企業請我們再利用機器上的舊零件。我們研究能否把它們堆疊成收納用品，或將較小的版本做成三明治盒等物件。重點是重新看見材料的價值，找出適合它的用途，而不是直接把它當作廢棄物。"
+          ],
+          [
+            "想投入永續設計、成立自己工作室的年輕人，應該注意什麼？",
+            "看看周遭的產業，找出你能提出新解法的問題；也看看有哪些有意思的材料。很多形狀和物件早已存在，不一定需要從零開始，可以思考如何把既有材料與物件放進不同的情境或空間。"
+          ],
+          [
+            "年輕設計師需要具備哪些能力？",
+            "一些基本的動手能力很重要，例如做紙板模型、畫草圖，以及用鋸切等工具處理材料。我相信，好的設計來自手與思考之間的良好連結。"
+          ],
+          [
+            "從設計到製作都在工作室完成嗎？什麼時候會尋求外部協作？",
+            "很多構件由我在工作室製作，但也會使用外部加工，例如金屬雷射切割、粉體塗裝或家具塗裝。當產量變大，例如一款燈需要製作上千件時，我會考慮批量訂購零件，再帶回工作室組裝。"
+          ],
+          [
+            "如果與台灣合作，你最有興趣的是什麼？也能介紹這次的合作作品嗎？",
+            "我會想到射出成型等製造技術，以及製作新物件或零件的可能性。我認為台灣在製造、較小批量及討論製作方式上，有值得合作的機會。這次我們設計了一個帶有護身符意涵的圖騰物件：可以組裝、翅膀會動，也能用束帶固定在自行車上。"
+          ],
+          [
+            "你怎麼看 AI？會在設計工作中使用它嗎？",
+            "我把 AI 看作需要善用的新工具，但人的思考、創意與手作仍是設計的重要部分。我有時會用 AI，把紙板模型換成不同材質的視覺效果，幫助客戶想像成品。它能協助呈現印象，卻不能代替我們發展真正的設計，或把椅子實際製造出來。"
+          ],
+          [
+            "最後，有什麼話想對台灣的年輕人說？",
+            "享受動手做的過程，創造新的事物。看看自己如何能對他人有所幫助，找到身為設計師的價值，並好好運用這份價值。"
+          ]
         ],
         "people": [
           {
@@ -436,9 +580,18 @@
         "expertise": "家具與空間物件設計、Second Chance 舊木構件再利用、摺紙燈具、手工原型與企業材料再設計。",
         "collaboration": "適合有舊家具、木材或工業零件需要再利用的團隊，以及尋求產品原型、燈具開發與製造協作的夥伴。訪談中也提及與台灣在射出成型及小批量製造上的合作興趣。",
         "links": [
-          { "label": "設計師官網", "url": "https://www.tijnvanorsouw.nl/about/" },
-          { "label": "荷蘭設計週｜Renewed Purpose", "url": "https://app-api.ddw.nl/nl/programma/archief/2025/renewed-purpose" },
-          { "label": "info@tijnvanorsouw.nl", "url": "mailto:info@tijnvanorsouw.nl" }
+          {
+            "label": "設計師官網",
+            "url": "https://www.tijnvanorsouw.nl/about/"
+          },
+          {
+            "label": "荷蘭設計週｜Renewed Purpose",
+            "url": "https://app-api.ddw.nl/nl/programma/archief/2025/renewed-purpose"
+          },
+          {
+            "label": "info@tijnvanorsouw.nl",
+            "url": "mailto:info@tijnvanorsouw.nl"
+          }
         ],
         "case": {
           "title": "Second Chance",
@@ -462,21 +615,55 @@
         "eyebrow": "Tijn van Orsouw · Furniture, interiors and material reuse",
         "headline": "Letting old materials shape new work: Tijn van Orsouw’s design practice",
         "metaDescription": "Interview with Dutch product designer Tijn van Orsouw on his Second Chance furniture series, industrial part reuse, and small-batch manufacturing with Taiwan.",
-        "tags": ["Furniture Reuse", "Industrial Parts", "Lighting"],
+        "tags": [
+          "Furniture Reuse",
+          "Industrial Parts",
+          "Lighting"
+        ],
         "taiwanFitShort": "Injection molding, small-batch production & corporate material redesign",
         "pullQuote": "Many shapes and objects already exist; rather than starting over, consider how to use them in a different context. Strong designs come from a good connection between hand and mind.",
         "videoAria": "Tijn van Orsouw — one-minute interview highlights",
         "qa": [
-          ["Could you briefly introduce your studio and design approach?", "My early designs explored movement and how people interact with objects. I want design to create new experiences. Most of my work begins with existing materials that tell their own stories; materials, objects and shapes come together in new functional ways and create new interactions in a space."],
-          ["How do you begin a sustainable design project?", "Sometimes a material or shape catches my interest; sometimes a company brings a brief. My strength is making new things from existing objects. I look at the properties of materials and shapes, then explore how to transform them or add a small design intervention to give them a new function."],
-          ["Could you introduce Second Chance and the pieces you are developing?", "We salvage usable turned wooden components from chairs that are nearly broken, reshape them and give them new functions. Alongside mirrors, we are developing a cabinet and exploring how to connect the wooden poles into a lamp that grows around it like a vine."],
-          ["Do companies bring you old materials to turn into new products?", "Yes. One company asked us to reuse old machine parts. We explored stacking them into organizers or using a smaller version as a sandwich box. It is about finding value in the material again and identifying a suitable use, rather than simply treating it as waste."],
-          ["What would you suggest to young people who want to enter sustainable design and start a studio?", "Look at the industries around you and see which problems you could offer new solutions to. Explore the interesting materials that are already out there. Many shapes and objects already exist; rather than starting over, consider how to use them in a different context or space."],
-          ["What skills should young designers develop?", "Basic hands-on skills matter: making a cardboard model, sketching and working with materials using tools such as saws. I believe strong designs come from a good connection between hand and mind."],
-          ["Do you make everything in your studio, and when do you work with outside specialists?", "Many components are made in my studio, but I also use outside processes such as metal laser cutting, powder coating and furniture painting. For a larger production run—such as a thousand lamps—I look at ordering parts in bulk, then assemble them here in the studio."],
-          ["What interests you about collaborating with Taiwan, and could you introduce this collaboration?", "I think of manufacturing techniques such as injection molding and the possibilities for making new objects or components. In my view, Taiwan offers opportunities for production, smaller quantities and discussing how parts can be made. For this collaboration, we designed a totem with a protective, talisman-like meaning. It can be assembled, has moving wings and attaches to a bicycle with a cable tie."],
-          ["How do you see AI, and do you use it in your design work?", "I see AI as a new tool to use wisely, while human thought, creativity and hands remain central to design. Sometimes I use it to visualize a cardboard model in different materials so clients can imagine the result. It helps communicate an impression, but it does not replace developing a good design or physically making a chair."],
-          ["Finally, what would you like to say to young people in Taiwan?", "Enjoy working with your hands and creating new things. See how you can be helpful, find your value as a designer and use it wisely."]
+          [
+            "Could you briefly introduce your studio and design approach?",
+            "My early designs explored movement and how people interact with objects. I want design to create new experiences. Most of my work begins with existing materials that tell their own stories; materials, objects and shapes come together in new functional ways and create new interactions in a space."
+          ],
+          [
+            "How do you begin a sustainable design project?",
+            "Sometimes a material or shape catches my interest; sometimes a company brings a brief. My strength is making new things from existing objects. I look at the properties of materials and shapes, then explore how to transform them or add a small design intervention to give them a new function."
+          ],
+          [
+            "Could you introduce Second Chance and the pieces you are developing?",
+            "We salvage usable turned wooden components from chairs that are nearly broken, reshape them and give them new functions. Alongside mirrors, we are developing a cabinet and exploring how to connect the wooden poles into a lamp that grows around it like a vine."
+          ],
+          [
+            "Do companies bring you old materials to turn into new products?",
+            "Yes. One company asked us to reuse old machine parts. We explored stacking them into organizers or using a smaller version as a sandwich box. It is about finding value in the material again and identifying a suitable use, rather than simply treating it as waste."
+          ],
+          [
+            "What would you suggest to young people who want to enter sustainable design and start a studio?",
+            "Look at the industries around you and see which problems you could offer new solutions to. Explore the interesting materials that are already out there. Many shapes and objects already exist; rather than starting over, consider how to use them in a different context or space."
+          ],
+          [
+            "What skills should young designers develop?",
+            "Basic hands-on skills matter: making a cardboard model, sketching and working with materials using tools such as saws. I believe strong designs come from a good connection between hand and mind."
+          ],
+          [
+            "Do you make everything in your studio, and when do you work with outside specialists?",
+            "Many components are made in my studio, but I also use outside processes such as metal laser cutting, powder coating and furniture painting. For a larger production run—such as a thousand lamps—I look at ordering parts in bulk, then assemble them here in the studio."
+          ],
+          [
+            "What interests you about collaborating with Taiwan, and could you introduce this collaboration?",
+            "I think of manufacturing techniques such as injection molding and the possibilities for making new objects or components. In my view, Taiwan offers opportunities for production, smaller quantities and discussing how parts can be made. For this collaboration, we designed a totem with a protective, talisman-like meaning. It can be assembled, has moving wings and attaches to a bicycle with a cable tie."
+          ],
+          [
+            "How do you see AI, and do you use it in your design work?",
+            "I see AI as a new tool to use wisely, while human thought, creativity and hands remain central to design. Sometimes I use it to visualize a cardboard model in different materials so clients can imagine the result. It helps communicate an impression, but it does not replace developing a good design or physically making a chair."
+          ],
+          [
+            "Finally, what would you like to say to young people in Taiwan?",
+            "Enjoy working with your hands and creating new things. See how you can be helpful, find your value as a designer and use it wisely."
+          ]
         ],
         "people": [
           {
@@ -490,9 +677,18 @@
         "expertise": "Furniture and spatial objects, Second Chance wooden-component reuse, origami lighting, hands-on prototyping and redesign with company materials.",
         "collaboration": "For teams reusing old furniture, timber or industrial parts, and partners seeking product prototypes, lighting development or manufacturing collaboration. In the interview, Tijn also expressed interest in injection molding and smaller production runs with Taiwan.",
         "links": [
-          { "label": "Designer’s website", "url": "https://www.tijnvanorsouw.nl/about/" },
-          { "label": "Dutch Design Week · Renewed Purpose", "url": "https://app-api.ddw.nl/nl/programma/archief/2025/renewed-purpose" },
-          { "label": "info@tijnvanorsouw.nl", "url": "mailto:info@tijnvanorsouw.nl" }
+          {
+            "label": "Designer’s website",
+            "url": "https://www.tijnvanorsouw.nl/about/"
+          },
+          {
+            "label": "Dutch Design Week · Renewed Purpose",
+            "url": "https://app-api.ddw.nl/nl/programma/archief/2025/renewed-purpose"
+          },
+          {
+            "label": "info@tijnvanorsouw.nl",
+            "url": "mailto:info@tijnvanorsouw.nl"
+          }
         ],
         "case": {
           "title": "Second Chance",
@@ -539,21 +735,55 @@
         "eyebrow": "BlueCity · 循環創業、營運與跨域合作",
         "headline": "循環創業從哪裡開始？Marije Stijkel 談夥伴與實驗",
         "metaDescription": "專訪鹿特丹循環經濟地標 BlueCity 總監 Marije Stijkel，分享廢棄水上樂園 Tropicana 轉型為循環創業實驗場域的營運與社群經驗。",
-        "tags": ["循環創業", "空間活化", "實驗場域"],
+        "tags": [
+          "循環創業",
+          "空間活化",
+          "實驗場域"
+        ],
         "taiwanFitShort": "循環育成交流、閒置空間活化與國際創業社群串聯",
         "pullQuote": "BlueCity 十年後仍在運作，說明循環創業者需要一個能找到彼此、互相支持並動手實驗的地方。",
         "videoAria": "Marije Stijkel（BlueCity）一分鐘訪談精華",
         "qa": [
-          ["能介紹你在 BlueCity 的角色嗎？", "我是 BlueCity 的總監。我有營運管理背景。BlueCity 經過十年探索後，需要把場館和創業者社群的營運帶到下一個階段，這是我加入的原因之一。"],
-          ["為什麼從鹿特丹國際影展轉到 BlueCity？", "我仍然很喜愛藝術電影，也很珍惜在影展的工作。這次轉換是因為我希望做出對未來世代有影響的事。"],
-          ["BlueCity 目前處在什麼轉型階段？", "前十年做了很多開創性的工作，也讓大部分場館有了循環用途。留下來的部分往往最難處理，包括我們談話所在的圓頂空間。"],
-          ["你希望接下來推動哪些改變？", "我想讓創業者社群和網絡更被看見，透過公開活動與創業計畫讓他們參與，也希望改善場館的商業營運。"],
-          ["哪些團隊會在 BlueCity 工作？", "這裡有需要辦公室的團隊，也有需要實際生產空間的創業者。場內的實驗室讓一些團隊可以測試材料、原型和製程。"],
-          ["最能代表 BlueCity 價值的是哪個案例？", "我會選整個社群。BlueCity 十年後仍在運作，說明循環創業者需要一個能找到彼此、互相支持的地方。"],
-          ["哪些循環方案值得擴大？", "這裡有團隊處理港口、食品、建築、能源與運輸等議題。許多方案都有擴大的必要，具體做法要看它解決的是哪一類問題。"],
-          ["BlueCity 只接納鹿特丹或荷蘭的團隊嗎？", "我們向循環創業者開放。評估時會看團隊的循環目標和發展潛力，以及是否適合這個社群。"],
-          ["能分享跨團隊合作的例子嗎？", "Superuse 建築團隊整理可再利用材料的來源，也會把找到的材料用在專案裡。另一個例子是 Mill Republic，把當地穀物加工後供應給當地麵包店。"],
-          ["想支持循環創業的年輕人，可以從哪裡開始？", "可以先參加 BlueCity 的社群聚會，認識場內外的創業者，聽他們正在做什麼、有哪些需求。育成計畫也是接觸這個領域的入口。"]
+          [
+            "能介紹你在 BlueCity 的角色嗎？",
+            "我是 BlueCity 的總監。我有營運管理背景。BlueCity 經過十年探索後，需要把場館和創業者社群的營運帶到下一個階段，這是我加入的原因之一。"
+          ],
+          [
+            "為什麼從鹿特丹國際影展轉到 BlueCity？",
+            "我仍然很喜愛藝術電影，也很珍惜在影展的工作。這次轉換是因為我希望做出對未來世代有影響的事。"
+          ],
+          [
+            "BlueCity 目前處在什麼轉型階段？",
+            "前十年做了很多開創性的工作，也讓大部分場館有了循環用途。留下來的部分往往最難處理，包括我們談話所在的圓頂空間。"
+          ],
+          [
+            "你希望接下來推動哪些改變？",
+            "我想讓創業者社群和網絡更被看見，透過公開活動與創業計畫讓他們參與，也希望改善場館的商業營運。"
+          ],
+          [
+            "哪些團隊會在 BlueCity 工作？",
+            "這裡有需要辦公室的團隊，也有需要實際生產空間的創業者。場內的實驗室讓一些團隊可以測試材料、原型和製程。"
+          ],
+          [
+            "最能代表 BlueCity 價值的是哪個案例？",
+            "我會選整個社群。BlueCity 十年後仍在運作，說明循環創業者需要一個能找到彼此、互相支持的地方。"
+          ],
+          [
+            "哪些循環方案值得擴大？",
+            "這裡有團隊處理港口、食品、建築、能源與運輸等議題。許多方案都有擴大的必要，具體做法要看它解決的是哪一類問題。"
+          ],
+          [
+            "BlueCity 只接納鹿特丹或荷蘭的團隊嗎？",
+            "我們向循環創業者開放。評估時會看團隊的循環目標和發展潛力，以及是否適合這個社群。"
+          ],
+          [
+            "能分享跨團隊合作的例子嗎？",
+            "Superuse 建築團隊整理可再利用材料的來源，也會把找到的材料用在專案裡。另一個例子是 Mill Republic，把當地穀物加工後供應給當地麵包店。"
+          ],
+          [
+            "想支持循環創業的年輕人，可以從哪裡開始？",
+            "可以先參加 BlueCity 的社群聚會，認識場內外的創業者，聽他們正在做什麼、有哪些需求。育成計畫也是接觸這個領域的入口。"
+          ]
         ],
         "people": [
           {
@@ -567,9 +797,18 @@
         "expertise": "循環創業社群、場域營運、實驗空間與跨團隊交流。",
         "collaboration": "適合循環創業團隊、育成單位及規劃閒置空間再利用的夥伴。",
         "links": [
-          { "label": "BlueCity｜Marije Stijkel", "url": "https://bluecity.nl/over-bluecity/team/marije-stijkel" },
-          { "label": "總監任命與營運背景", "url": "https://bluecity.nl/en/nieuws/marije-stijkel-is-de-nieuwe-directeur-van-bluecity" },
-          { "label": "info@bluecity.nl", "url": "mailto:info@bluecity.nl" }
+          {
+            "label": "BlueCity｜Marije Stijkel",
+            "url": "https://bluecity.nl/over-bluecity/team/marije-stijkel"
+          },
+          {
+            "label": "總監任命與營運背景",
+            "url": "https://bluecity.nl/en/nieuws/marije-stijkel-is-de-nieuwe-directeur-van-bluecity"
+          },
+          {
+            "label": "info@bluecity.nl",
+            "url": "mailto:info@bluecity.nl"
+          }
         ],
         "case": {
           "title": "Tropicana → BlueCity",
@@ -593,21 +832,55 @@
         "eyebrow": "BlueCity · Circular entrepreneurship, operations and collaboration",
         "headline": "Where does circular entrepreneurship start? Marije Stijkel on partners and experiments",
         "metaDescription": "Interview with Marije Stijkel, director of Rotterdam’s BlueCity, on transforming the former Tropicana swimming pool into a thriving hub for circular entrepreneurs.",
-        "tags": ["Circular Ventures", "Adaptive Reuse", "Labs & Hub"],
+        "tags": [
+          "Circular Ventures",
+          "Adaptive Reuse",
+          "Labs & Hub"
+        ],
         "taiwanFitShort": "Circular incubation, vacant-space reuse & cross-border community exchange",
         "pullQuote": "The fact that BlueCity is still here after ten years shows the value of giving circular entrepreneurs a place to find and support each other.",
         "videoAria": "Marije Stijkel (BlueCity) — one-minute interview highlights",
         "qa": [
-          ["Could you introduce your role at BlueCity?", "I’m BlueCity’s director and come from an operations background. After a decade of pioneering, BlueCity needed to strengthen how the building and entrepreneurial community operate. That was one reason I joined."],
-          ["Why did you move from the International Film Festival Rotterdam to BlueCity?", "I still care deeply about arthouse film and value my time at the festival. I wanted my next role to have an impact for future generations."],
-          ["What stage of transition is BlueCity in now?", "The first ten years were about pioneering, and much of the building has been repurposed. The remaining spaces are often the hardest to tackle, including the dome where we spoke."],
-          ["What changes would you like to make next?", "I want to give the community and network more visibility through public and venture programs. I also want to improve how the building operates commercially."],
-          ["What kinds of teams work at BlueCity?", "Some teams need offices; others need space to make things. The labs give teams places to test materials, prototypes and processes."],
-          ["Which example best represents BlueCity’s value?", "I would choose the whole community. The fact that BlueCity is still here after ten years shows the value of giving circular entrepreneurs a place to find and support each other."],
-          ["Which circular solutions are worth scaling?", "Teams here work on issues ranging from ports and food to construction, energy and transport. Many solutions deserve to grow, and the way to do it depends on the problem each one addresses."],
-          ["Is BlueCity limited to teams from Rotterdam or the Netherlands?", "We’re open to circular entrepreneurs. We look at a team’s circular ambitions and potential, and how it might fit into the community."],
-          ["Could you give an example of collaboration?", "The architects at Superuse map sources of reusable materials and draw on them for projects. Mill Republic is another example: it processes local grains and supplies local bakeries."],
-          ["Where can young people who want to support circular ventures begin?", "Come to a BlueCity town hall and meet entrepreneurs from inside and outside the community. Hear what they’re working on and what support they need. Incubator programs are another way in."]
+          [
+            "Could you introduce your role at BlueCity?",
+            "I’m BlueCity’s director and come from an operations background. After a decade of pioneering, BlueCity needed to strengthen how the building and entrepreneurial community operate. That was one reason I joined."
+          ],
+          [
+            "Why did you move from the International Film Festival Rotterdam to BlueCity?",
+            "I still care deeply about arthouse film and value my time at the festival. I wanted my next role to have an impact for future generations."
+          ],
+          [
+            "What stage of transition is BlueCity in now?",
+            "The first ten years were about pioneering, and much of the building has been repurposed. The remaining spaces are often the hardest to tackle, including the dome where we spoke."
+          ],
+          [
+            "What changes would you like to make next?",
+            "I want to give the community and network more visibility through public and venture programs. I also want to improve how the building operates commercially."
+          ],
+          [
+            "What kinds of teams work at BlueCity?",
+            "Some teams need offices; others need space to make things. The labs give teams places to test materials, prototypes and processes."
+          ],
+          [
+            "Which example best represents BlueCity’s value?",
+            "I would choose the whole community. The fact that BlueCity is still here after ten years shows the value of giving circular entrepreneurs a place to find and support each other."
+          ],
+          [
+            "Which circular solutions are worth scaling?",
+            "Teams here work on issues ranging from ports and food to construction, energy and transport. Many solutions deserve to grow, and the way to do it depends on the problem each one addresses."
+          ],
+          [
+            "Is BlueCity limited to teams from Rotterdam or the Netherlands?",
+            "We’re open to circular entrepreneurs. We look at a team’s circular ambitions and potential, and how it might fit into the community."
+          ],
+          [
+            "Could you give an example of collaboration?",
+            "The architects at Superuse map sources of reusable materials and draw on them for projects. Mill Republic is another example: it processes local grains and supplies local bakeries."
+          ],
+          [
+            "Where can young people who want to support circular ventures begin?",
+            "Come to a BlueCity town hall and meet entrepreneurs from inside and outside the community. Hear what they’re working on and what support they need. Incubator programs are another way in."
+          ]
         ],
         "people": [
           {
@@ -621,9 +894,18 @@
         "expertise": "Circular entrepreneurship communities, hub operations, experimental space and collaboration.",
         "collaboration": "For circular ventures, incubators and partners exploring adaptive reuse of vacant buildings.",
         "links": [
-          { "label": "BlueCity · Marije Stijkel", "url": "https://bluecity.nl/over-bluecity/team/marije-stijkel" },
-          { "label": "Appointment and operations background", "url": "https://bluecity.nl/en/nieuws/marije-stijkel-is-de-nieuwe-directeur-van-bluecity" },
-          { "label": "info@bluecity.nl", "url": "mailto:info@bluecity.nl" }
+          {
+            "label": "BlueCity · Marije Stijkel",
+            "url": "https://bluecity.nl/over-bluecity/team/marije-stijkel"
+          },
+          {
+            "label": "Appointment and operations background",
+            "url": "https://bluecity.nl/en/nieuws/marije-stijkel-is-de-nieuwe-directeur-van-bluecity"
+          },
+          {
+            "label": "info@bluecity.nl",
+            "url": "mailto:info@bluecity.nl"
+          }
         ],
         "case": {
           "title": "Tropicana → BlueCity",
@@ -670,43 +952,88 @@
         "city": "荷蘭・鹿特丹",
         "eyebrow": "Holland Circular Hotspot · 循環經濟與國際產業合作",
         "headline": "材料要留在循環裡，誰需要坐到同一張桌前？",
-        "metaDescription": "專訪 Holland Circular Hotspot 執行長 Freek van Eijk 與營運長 Vesna Lavtizar，解析荷蘭公私協力循環生態系與台荷跨國合作橋樑。",
-        "tags": ["公私協力", "國際媒合", "價值鏈政策"],
-        "taiwanFitShort": "串聯荷蘭循環產業網絡、企業參訪與公私部門跨國媒合",
-        "pullQuote": "試著用整條價值鏈看自己的工作。理解資源、能源與產業之間的關係，會讓人更容易找到可以著力的位置。",
+        "metaDescription": "專訪 Holland Circular Hotspot 執行長 Freek van Eijk 與營運長 Vesna Lavtizar，從荷蘭 150 年廢棄物管理演進與 2050 全面循環目標，深入解析全球 19 屆循環熱點、80% 社會創新與台荷跨國合作橋樑。",
+        "tags": [
+          "公私協力",
+          "國際媒合",
+          "價值鏈政策"
+        ],
+        "taiwanFitShort": "串聯荷蘭與歐洲循環產業網絡、法規落地指引與公私部門跨國媒合",
+        "pullQuote": "想像手裡握著一塊榨完汁的橘子皮——你看見的是得花錢丟棄的垃圾，還是香水、手工皂與天然精油？看見機會與解方而非問題，正是循環經濟最迷人的思維翻轉。",
         "videoAria": "Freek van Eijk 與 Vesna Lavtizar（Holland Circular Hotspot）一分鐘訪談精華",
         "qa": [
-          ["能介紹 Holland Circular Hotspot 嗎？", "我們是設在鹿特丹的荷蘭基金會，目標是在國際上推動循環經濟，讓不同地方的團隊找到可以合作的人。"],
-          ["荷蘭的循環經濟生態有哪些特色？", "我們習慣從實作中學習，也重視合作。政府、企業、研究人員和公民社會需要一起參與。荷蘭長期共同治水，也是這種合作習慣的一個背景。"],
-          ["為什麼荷蘭需要推動循環經濟？", "我們高度依賴外部資源，也面對氣候變遷。提高資源韌性、降低環境影響，是推動循環經濟的實際理由。"],
-          ["荷蘭是怎麼走到今天的？", "起初是為了衛生而處理廢棄物。後來掩埋場滲漏與焚化排放讓人注意到環境保護，工作逐漸擴及整條價值鏈，目標也轉向讓材料維持更久的價值。"],
-          ["你們的角色如何促成台荷連結？", "我們協助不同地方的團隊找到彼此。例如把台灣的能力與荷蘭的經驗接起來，讓雙方有機會發展新的合作。"],
-          ["Circular Hotspot 活動的目的為何？", "活動除了讓人分享經驗，也希望讓與會者採取行動，讓主辦地能從活動延伸出具體改變。"],
-          ["Vesna，你在基金會與活動中負責什麼？", "我在荷蘭基金會擔任營運長，重點是業務發展與培育循環熱點。另一個名為 Circular Hotspot 的組織則負責持續發展相關活動。"],
-          ["串連不同國家的企業和政府時，最難的是什麼？", "各國的政治、經濟、社會環境與法規不同。協助一家企業找海外夥伴時，要先了解當地如何運作，以及該從哪個管道接觸。"],
-          ["年輕人有哪些循環經濟的職涯機會？", "循環工作遍及許多產業。以化學為例，研究替代材料或提高材料使用效率，就是其中一種工作。年輕人也可以創造新的職務。"],
-          ["你會給想進入這個領域的人什麼建議？", "試著用整條價值鏈看自己的工作。以農業來說，它也牽涉能源與水。理解這些關係，會讓人更容易找到可以著力的位置。"]
+          [
+            "能簡短介紹 Holland Circular Hotspot 嗎？",
+            "Holland Circular Hotspot 是一間總部設於鹿特丹的荷蘭基金會，核心使命是在國際舞台上推動循環經濟。由於氣候衝擊不會在國界線前止步、全球資源貿易路線彼此交織，我們串聯各國公私部門與利害關係人，將荷蘭身為先行者所累積的解方因地制宜帶往世界，創造雙贏——在我們看來，循環經濟正是本世紀最龐大的商業機會。"
+          ],
+          [
+            "荷蘭的循環經濟生態有哪些獨特之處？",
+            "可以用兩大特質概括：第一是「務實」，習慣從做中學、快速試錯，不是贏得成果就是學到經驗；第二是「跨界協作」，政府與企業都無法獨自完成轉型，必須結合科學家與公民社會攜手並進。從中世紀開始，荷蘭人便必須通力合作治水才能不讓雙腳泡在水裡，合作與創新早已刻進我們的文化基因。"
+          ],
+          [
+            "為什麼荷蘭如此迫切需要推動循環經濟？",
+            "荷蘭時刻面臨氣候變遷威脅，本世紀末海平面可能上升 1.2 公尺，且本身極度缺乏天然資源、高度依賴進口。因此建立資源韌性與降低環境衝擊完全合乎邏輯。循環經濟讓我們以更高效率運用材料、打造長久耐用的高品質產品，甚至從廢棄物中創造高價值——例如從漁業副產物中萃取出醫藥原料。"
+          ],
+          [
+            "歷經 150 年，荷蘭的循環經濟是怎麼走到今天的？",
+            "荷蘭奠基在 150 年廢棄物管理的演進之上：起初是為了解決健康與衛生問題而清運垃圾；一百年後面對掩埋場滲漏與焚化爐排放，轉向環境保護；接著領悟到核心不只是回收，而是著眼整條價值鏈——「廢棄物只是失去價值的資源」，必須盡可能長久保留它的最高價值。如今「2050 年全面循環」更成為凝聚無數人共同奔赴的登月目標。"
+          ],
+          [
+            "你們的角色如何促成台灣與荷蘭的深度連結？",
+            "我們是推動發展的催化劑與媒合橋樑，把台灣最棒的優勢結合荷蘭最棒的經驗，激盪出全新合作。我第一次造訪台灣時就注意到台灣已是循環經濟領先者，民間與公部門各自動能十足但連結還不夠緊密；去年我們重返台灣參與亞太循環經濟熱點（Asia-Pacific Circular Hotspot）盛會，首次看見公私部門真正攜手並進、激發出強大能量，令人深信台灣的巨大潛力。"
+          ],
+          [
+            "全球 19 屆 Circular Hotspot 活動真正想促成什麼？",
+            "Circular Hotspot 不是單純分享知識的一般研討會，而是更具行動力的催化平台，至今已在全球六大洲舉辦 19 屆，希望在每個主辦地都留下實質改變。許多國家並不缺乏漂亮的政策，但政策與落地之間存在斷層，甚至新法規頒布了產業界卻毫不知情；我們將所有利害關係人聚在一起修補溝通落差，讓改變在地方與國家層級真正發生。"
+          ],
+          [
+            "Vesna 與 Freek，你們在兩個組織中各自扮演什麼角色？",
+            "我們運作著兩個互補組織：第一個是荷蘭基金會 Holland Circular Hotspot，由 Freek 擔任執行長，我（Vesna）擔任營運長，負責業務拓展與培育各地循環熱點；另一個全球組織 Circular Hotspot 則承接並持續壯大全球熱點活動網絡，由我與 Freek 共同擔任執行董事，作為連結歐洲與世界的雙向門戶，也促成台灣與拉丁美洲、非洲與歐洲間的跨洲串聯。"
+          ],
+          [
+            "串聯不同國家的企業與政府時，最難克服的是什麼？",
+            "每個國家都擁有截然不同的政治、經濟、社會脈絡與法規。舉例來說，當一家台灣企業來到荷蘭、由我們協助落地時，他們必須熟知並遵守荷蘭法規，商業模式往往需要因地制宜微調。雖然各地溝通切角不同，但本質始終如一：讓資源長久留在最高價值循環中，打造具包容性的新供應鏈，一邊建構未來、一邊拆解舊線性經濟。"
+          ],
+          [
+            "年輕人在循環經濟裡，有哪些令人振奮的職涯機會？",
+            "還有什麼比「一邊賺錢、一邊守護當代與未來世代」更有成就感的工作呢？循環經濟除了技術創新，恐怕高達 80% 是「社會創新」——如何協作、衡量循環成效、建立對的法規與認證標準。而且循環經濟才剛起步，遍及化學、材料效率與各行各業，年輕世代不只能投身現有職務，更有龐大空間自己開創全新職涯。"
+          ],
+          [
+            "最後，對想進入這個領域的年輕世代有什麼建議？",
+            "試著以跨領域價值鏈看待自己的工作：例如農業同時關聯能源、水資源、包裝與健康。想像手裡握著一塊榨完汁的橘子皮——你看見的是得花錢丟棄的垃圾，還是香水、手工皂與天然精油？看見機會與解方而非問題，正是循環經濟最迷人的思維翻轉。我們期待未來不再區分「循環經濟」，而是所有經濟本質上都是循環的——歡迎年輕世代一起接下屬於共同未來的挑戰。"
+          ]
         ],
         "people": [
           {
             "name": "Freek van Eijk",
-            "role": "執行長",
+            "role": "Holland Circular Hotspot 執行長 · Circular Hotspot 共同執行董事",
             "portrait": "media/holland-circular-hotspot-portrait.jpg",
             "alt": "Holland Circular Hotspot 執行長 Freek van Eijk",
-            "bio": "Freek 擔任 Holland Circular Hotspot 執行長，帶領組織連結企業、知識機構與公共部門，推動循環經濟的國際交流與合作。"
+            "bio": "Freek 擔任 Holland Circular Hotspot 執行長暨全球組織 Circular Hotspot 共同執行董事，帶領團隊串聯企業、知識機構與公部門，推動歐洲、台灣與全球六大洲的循環經濟交流合作。"
           },
           {
             "name": "Vesna Lavtizar",
-            "role": "營運長",
+            "role": "Holland Circular Hotspot 營運長 · Circular Hotspot 共同執行董事",
             "portrait": "media/vesna-lavtizar.jpeg",
             "alt": "Holland Circular Hotspot 營運長 Vesna Lavtizar",
-            "bio": "Vesna 擔任 Holland Circular Hotspot 營運長。她在訪談中分享業務發展、循環熱點網絡的推動，以及跨國合作時如何理解當地環境、協助夥伴建立連結。"
+            "bio": "Vesna 擔任 Holland Circular Hotspot 營運長暨 Circular Hotspot 共同執行董事，專注於國際業務拓展、培育全球 19 屆循環熱點網絡，並協助跨國企業理解在地法規與建立落地連結。"
           }
         ],
-        "expertise": "國際循環產業交流、公私部門串聯、考察與活動媒合。",
-        "collaboration": "適合尋找荷蘭循環產業網絡的企業、政府與研究機構。",
+        "expertise": "國際循環產業交流、公私部門跨界串聯、全球 Circular Hotspot 活動培育、荷蘭循環政策與企業落地媒合。",
+        "collaboration": "適合尋求荷蘭與歐洲循環產業網絡、法規落地指引與跨國技術交流的台灣企業、政府機關與研究機構。",
         "links": [
-          { "label": "Holland Circular Hotspot 官方團隊與聯絡方式", "url": "https://hollandcircularhotspot.nl/about-us/" }
+          {
+            "label": "Holland Circular Hotspot 官方網站",
+            "url": "https://hollandcircularhotspot.nl/"
+          },
+          {
+            "label": "Holland Circular Hotspot 官方團隊與聯絡方式",
+            "url": "https://hollandcircularhotspot.nl/about-us/"
+          },
+          {
+            "label": "Circular Hotspot 全球網絡",
+            "url": "https://circularhotspot.org/"
+          }
         ],
         "case": {
           "title": "Circular connections",
@@ -729,43 +1056,88 @@
         "city": "Rotterdam, NL",
         "eyebrow": "Holland Circular Hotspot · Circular economy and international industry collaboration",
         "headline": "Who needs to be at the table to keep materials in circulation?",
-        "metaDescription": "Interview with Freek van Eijk (CEO) and Vesna Lavtizar (COO) of Holland Circular Hotspot on Dutch public-private circular networks and Taiwan–Netherlands exchange.",
-        "tags": ["Public-Private", "Matchmaking", "Value Chain"],
-        "taiwanFitShort": "Connecting Taiwanese industry & researchers with Dutch circular networks",
-        "pullQuote": "Look at your work across the whole value chain. Understanding those connections helps you find where you can contribute.",
+        "metaDescription": "Interview with Freek van Eijk (CEO) and Vesna Lavtizar (COO) of Holland Circular Hotspot on 150 years of Dutch circular evolution, 19 global Circular Hotspot editions, 80% social innovation, and Taiwan–Netherlands collaboration.",
+        "tags": [
+          "Public-Private",
+          "Matchmaking",
+          "Value Chain"
+        ],
+        "taiwanFitShort": "Connecting Taiwanese companies, ministries & researchers with Dutch circular networks and regulatory guidance",
+        "pullQuote": "Imagine holding a squeezed orange peel—do you see waste to discard at a cost, or perfumes, soaps, and essential oils? Seeing opportunities and solutions instead of problems is the true mindset shift of the circular economy.",
         "videoAria": "Freek van Eijk and Vesna Lavtizar (Holland Circular Hotspot) — one-minute interview highlights",
         "qa": [
-          ["Could you introduce Holland Circular Hotspot?", "We’re a Dutch foundation based in Rotterdam. Our aim is to facilitate the circular economy internationally and help people in different places find collaborators."],
-          ["What is distinctive about the Dutch circular economy ecosystem?", "We tend to learn by doing and work collaboratively. Government, business, researchers and civil society all have a role. The Dutch history of managing water together helps explain that habit."],
-          ["Why is the circular economy important to the Netherlands?", "We depend heavily on resources from elsewhere and face climate pressures. Building resource resilience and reducing environmental impact are practical reasons to work on circularity."],
-          ["How did the Netherlands get to this point?", "It began with waste management and hygiene. Landfill leaks and incinerator emissions brought environmental protection into focus. The work widened to the whole value chain and to preserving material value longer."],
-          ["How does your role help connect Taiwan and the Netherlands?", "We help people from different places find each other. Bringing Taiwan’s capabilities together with Dutch experience can open up new collaborations."],
-          ["What are Circular Hotspot events intended to do?", "The events share experience and give people a way to act on it. We want the conversations to lead to change in the places hosting them."],
-          ["Vesna, what is your role in the foundation and the events?", "I’m chief of operations at the Dutch foundation, focused on business development and fostering circular hotspots. A separate organization, Circular Hotspot, now develops the events."],
-          ["What is hardest about connecting companies and governments across borders?", "Countries differ in politics, economics, social context and regulation. When helping a company find a partner abroad, we have to understand how things work locally and how best to approach people there."],
-          ["What career opportunities are there for young people?", "Circular work spans many sectors. In chemistry, for example, it could mean finding alternative materials or using them more efficiently. Young people can also create new roles."],
-          ["What advice would you give people entering the field?", "Look at your work across the whole value chain. Agriculture, for instance, is linked to energy and water. Understanding those connections helps you find where you can contribute."]
+          [
+            "Could you briefly introduce Holland Circular Hotspot?",
+            "Holland Circular Hotspot is a Rotterdam-based Dutch foundation dedicated to accelerating the circular economy internationally. Because climate impact never stops at borders and global resource trade lines are deeply interconnected, we bring stakeholders and countries together—adapting Dutch frontrunner solutions to local contexts for win-win partnerships. Above all, we see the circular economy as the biggest business opportunity of this century."
+          ],
+          [
+            "What makes the Dutch circular economy ecosystem unique?",
+            "Two traits stand out: pragmatism and collaboration. The Dutch take a learning-by-doing mindset—learn fast, fail fast, so you either win or you learn. Equally crucial is collaboration: neither government nor business can achieve the transition alone; scientists and civil society must also be on board. Since the Middle Ages, keeping our feet dry meant working together on water management, embedding collaboration and innovation directly into our genes."
+          ],
+          [
+            "Why is the circular economy essential to the Netherlands?",
+            "We face the continuous threat of climate change—including a projected 1.2-meter sea-level rise by the end of this century—paired with an extreme dependency on imported raw materials. Building resource resilience while lowering environmental impact is therefore essential. By using materials far more efficiently and designing durable, high-quality products, we reduce extraction and unlock higher value from waste—even extracting pharmaceutical ingredients from fishery by-products."
+          ],
+          [
+            "How did the Netherlands evolve to where it is today?",
+            "Our circular journey didn’t appear overnight—it grew out of 150 years of waste management. It began with solving health and hygiene issues, evolved a century later into environmental protection after landfill leakage and incinerator emissions, and eventually led to a value-chain realization: waste is simply a resource that lost its value, and our task is to preserve that value at the highest level for as long as possible. Today, our 2050 fully circular ambition serves as a unifying moonshot goal."
+          ],
+          [
+            "How does your role connect Taiwan and the Netherlands?",
+            "We act as catalysts, missionaries, and matchmakers linking offer and demand—combining the best of Taiwan with the best of the Netherlands to spark new partnerships. On my very first visit to Taiwan, I saw a clear circular frontrunner with vibrant public and private activity that wasn’t yet fully joined up. Returning last year for the Asia-Pacific Circular Hotspot event in Taiwan, seeing public and private actors truly working together created remarkable dynamics and reinforced my deep belief in Taiwan’s potential."
+          ],
+          [
+            "What are global Circular Hotspot events meant to achieve?",
+            "Circular Hotspot events are not conventional knowledge-sharing conferences—they are designed to be actionable. Across 19 editions on six continents, our goal is to spark lasting local and national change wherever an event is hosted. Many countries have impressive policies that fail in implementation because industry and regulators lack feedback loops. By bringing every stakeholder into one room, we bridge that gap so real implementation happens."
+          ],
+          [
+            "What are your roles across HCH and Circular Hotspot?",
+            "We operate two complementary organizations. The first is the Dutch foundation Holland Circular Hotspot, where Freek serves as Director and I (Vesna) serve as COO, focusing on business development and fostering circular hotspots. The second is Circular Hotspot, where Freek and I are Co-Directors overseeing the global Circular Hotspot event movement—serving as a two-way gateway linking Europe with the rest of the world, including cross-regional ties between Taiwan, Latin America, and Africa."
+          ],
+          [
+            "What is hardest about connecting partners across borders?",
+            "Every country has a distinct political, economic, social, and regulatory reality—working in the Netherlands is very different from Brazil or Nigeria. When we help a Taiwanese company establish in the Netherlands, complying with Dutch regulations often requires adapting their business model. While the message must be tailored to each region, the core principle never changes: keeping resources in circulation at their highest value while building inclusive supply chains and dismantling the linear economy."
+          ],
+          [
+            "What career opportunities await young people in circularity?",
+            "What could be more rewarding than earning a living while safeguarding present and future generations? Beyond technical innovation, roughly 80% of the transition is social innovation—learning how to collaborate, measure circularity, and design the right standards and regulations. Because the circular economy is still only at the beginning across every sector—from green chemistry to material efficiency—young people have enormous room both to step into circular roles and to invent entirely new jobs."
+          ],
+          [
+            "What advice would you give the next generation?",
+            "Look at your work through cross-sector value chains: agriculture connects directly to energy, water, packaging, and health. Imagine holding a squeezed orange peel—do you see waste to discard at a cost, or perfumes, soaps, and essential oils? That mindset shift—seeing solutions and opportunities instead of problems—is the magic of circularity. Our dream is a future where we no longer say “circular economy” because all economy is circular. To every young person watching: pick up the challenge for our collective future."
+          ]
         ],
         "people": [
           {
             "name": "Freek van Eijk",
-            "role": "Director & CEO",
+            "role": "CEO, Holland Circular Hotspot · Co-Director, Circular Hotspot",
             "portrait": "media/holland-circular-hotspot-portrait.jpg",
             "alt": "Freek van Eijk, CEO of Holland Circular Hotspot",
-            "bio": "Freek leads Holland Circular Hotspot, which connects companies, knowledge institutions and public authorities to advance international circular economy collaboration."
+            "bio": "Freek is CEO of Holland Circular Hotspot and Co-Director of Circular Hotspot, connecting companies, knowledge institutions, and public authorities to advance circular economy collaboration across Europe, Taiwan, and six continents."
           },
           {
             "name": "Vesna Lavtizar",
-            "role": "Chief Operating Officer",
+            "role": "COO, Holland Circular Hotspot · Co-Director, Circular Hotspot",
             "portrait": "media/vesna-lavtizar.jpeg",
             "alt": "Vesna Lavtizar, COO of Holland Circular Hotspot",
-            "bio": "Vesna is COO of Holland Circular Hotspot. In the interview, she discusses business development, supporting the circular hotspot network and connecting partners across different national contexts."
+            "bio": "Vesna is COO of Holland Circular Hotspot and Co-Director of Circular Hotspot, focusing on international business development, fostering 19 global Circular Hotspot editions, and helping partners navigate local regulations across borders."
           }
         ],
-        "expertise": "International circular industry exchange, public-private connections, missions and matchmaking.",
-        "collaboration": "For companies, governments and research organizations seeking Dutch circular economy networks.",
+        "expertise": "International circular industry exchange, public-private collaboration, global Circular Hotspot event curation, Dutch circular policy, and cross-border matchmaking.",
+        "collaboration": "For Taiwanese and international companies, governments, and research institutions seeking Dutch circular economy networks, regulatory guidance, and joint innovation.",
         "links": [
-          { "label": "Official team and contact details", "url": "https://hollandcircularhotspot.nl/about-us/" }
+          {
+            "label": "Holland Circular Hotspot website",
+            "url": "https://hollandcircularhotspot.nl/"
+          },
+          {
+            "label": "Official team and contact details",
+            "url": "https://hollandcircularhotspot.nl/about-us/"
+          },
+          {
+            "label": "Circular Hotspot global network",
+            "url": "https://circularhotspot.org/"
+          }
         ],
         "case": {
           "title": "Circular connections",
@@ -813,21 +1185,55 @@
         "eyebrow": "Draisma Industriële Vormgeving · 產品設計、發明與物件修復",
         "headline": "一顆用過的電池還能做什麼？Eibert Draisma 談設計與修復",
         "metaDescription": "專訪阿姆斯特丹設計師與發明家 Eibert Draisma，從 Battery Eaters 談物件修復情感、科學博物館套件，以及與台灣音響與照明設計的合作想像。",
-        "tags": ["修復設計", "互動電子", "科學教育"],
+        "tags": [
+          "修復設計",
+          "互動電子",
+          "科學教育"
+        ],
         "taiwanFitShort": "音響、照明、家電或互動裝置之耐用與可修復設計共創",
         "pullQuote": "我在意作品能不能好看、好用，並和使用者建立關係，讓人願意在它壞掉時拿去修。",
         "videoAria": "Eibert Draisma 一分鐘訪談精華",
         "qa": [
-          ["能簡單介紹你自己和你的工作嗎？", "我是設計師、發明家和藝術家。我為科學博物館開發工作坊套件，也做玻璃和機器人相關作品，另外還教設計方法。"],
-          ["你最想分享哪件展品？", "我想介紹 Battery Eaters。遙控器用不了的電池可能還有餘電，這些小裝置可以用看似沒電的電池運作。"],
-          ["最初是什麼啟發你重視材料再利用？", "我出生在尚比亞，父母在當地教書。小時候常看到人們修理、拆解物品，有時還把它們改成別的東西。這讓我很早就開始思考如何把產品做得更耐用。"],
-          ["你是先有點子，還是先從材料出發？", "要看專案。做玻璃時，我可能先研究製程。有時則先有明確問題，再找合適的做法。不論從哪裡開始，做好研究都能省時間，也能提高做出好產品的機會。"],
-          ["把想法做成產品，最常遇到什麼難題？", "科學博物館的工作坊預算通常有限。替兒童設計能自行組裝的套件時，最難的往往是把製作成本控制在預算內。"],
-          ["目前最喜歡哪個專案？", "現在是鳥鳴產生器。之前做過一個讓小朋友創造蛙鳴的裝置，接著想挑戰更逼真的鳥鳴。這件作品可以把軟體、電子與造型設計放在一起。"],
-          ["以前有和台灣設計師合作過嗎？", "還沒有。我和韓國、日本及中國的製造商有合作經驗，也注意到自己使用的不少零組件仰賴台灣的製造技術。"],
-          ["接下來有什麼創作計畫？", "我通常同時做幾個專案。訪談時我正在期待下一次玻璃作品展，也提到荷蘭國立玻璃博物館和 Museum JAN 等可能的展出機會。"],
-          ["你會給年輕設計師或藝術家什麼建議？", "可以把 AI 當作學習工具。它能幫你探索陌生領域、學習新的技術，也能協助你解決過去很難自己處理的問題。"],
-          ["如果和台灣設計師合作，你對什麼專案感興趣？", "音響、家具、照明或家電都可以。我更在意作品能不能好看、好用，並和使用者建立關係，讓人願意在它壞掉時拿去修。"]
+          [
+            "能簡單介紹你自己和你的工作嗎？",
+            "我是設計師、發明家和藝術家。我為科學博物館開發工作坊套件，也做玻璃和機器人相關作品，另外還教設計方法。"
+          ],
+          [
+            "你最想分享哪件展品？",
+            "我想介紹 Battery Eaters。遙控器用不了的電池可能還有餘電，這些小裝置可以用看似沒電的電池運作。"
+          ],
+          [
+            "最初是什麼啟發你重視材料再利用？",
+            "我出生在尚比亞，父母在當地教書。小時候常看到人們修理、拆解物品，有時還把它們改成別的東西。這讓我很早就開始思考如何把產品做得更耐用。"
+          ],
+          [
+            "你是先有點子，還是先從材料出發？",
+            "要看專案。做玻璃時，我可能先研究製程。有時則先有明確問題，再找合適的做法。不論從哪裡開始，做好研究都能省時間，也能提高做出好產品的機會。"
+          ],
+          [
+            "把想法做成產品，最常遇到什麼難題？",
+            "科學博物館的工作坊預算通常有限。替兒童設計能自行組裝的套件時，最難的往往是把製作成本控制在預算內。"
+          ],
+          [
+            "目前最喜歡哪個專案？",
+            "現在是鳥鳴產生器。之前做過一個讓小朋友創造蛙鳴的裝置，接著想挑戰更逼真的鳥鳴。這件作品可以把軟體、電子與造型設計放在一起。"
+          ],
+          [
+            "以前有和台灣設計師合作過嗎？",
+            "還沒有。我和韓國、日本及中國的製造商有合作經驗，也注意到自己使用的不少零組件仰賴台灣的製造技術。"
+          ],
+          [
+            "接下來有什麼創作計畫？",
+            "我通常同時做幾個專案。訪談時我正在期待下一次玻璃作品展，也提到荷蘭國立玻璃博物館和 Museum JAN 等可能的展出機會。"
+          ],
+          [
+            "你會給年輕設計師或藝術家什麼建議？",
+            "可以把 AI 當作學習工具。它能幫你探索陌生領域、學習新的技術，也能協助你解決過去很難自己處理的問題。"
+          ],
+          [
+            "如果和台灣設計師合作，你對什麼專案感興趣？",
+            "音響、家具、照明或家電都可以。我更在意作品能不能好看、好用，並和使用者建立關係，讓人願意在它壞掉時拿去修。"
+          ]
         ],
         "people": [
           {
@@ -841,8 +1247,14 @@
         "expertise": "互動裝置、電子與機構設計、玻璃作品、科學教育工作坊。",
         "collaboration": "適合博物館、教育機構與希望開發互動或長壽命產品的品牌。",
         "links": [
-          { "label": "設計師與作品背景", "url": "https://www.eibertdraisma.nl/about/" },
-          { "label": "工作室聯絡方式", "url": "https://www.eibertdraisma.nl/contact/" }
+          {
+            "label": "設計師與作品背景",
+            "url": "https://www.eibertdraisma.nl/about/"
+          },
+          {
+            "label": "工作室聯絡方式",
+            "url": "https://www.eibertdraisma.nl/contact/"
+          }
         ],
         "case": {
           "title": "Battery Eaters",
@@ -866,21 +1278,55 @@
         "eyebrow": "Draisma Industriële Vormgeving · Product design, invention and repair",
         "headline": "What can a used battery still do? Eibert Draisma on design and repair",
         "metaDescription": "Interview with Amsterdam designer and inventor Eibert Draisma on Battery Eaters, emotional durability, science workshops, and collaborating with Taiwanese designers.",
-        "tags": ["Repairability", "Interactive Tech", "Science Kits"],
+        "tags": [
+          "Repairability",
+          "Interactive Tech",
+          "Science Kits"
+        ],
         "taiwanFitShort": "Co-designing repairable audio, lighting, furniture & interactive products",
         "pullQuote": "I care about making something attractive and useful that people form a bond with and want to repair when it stops working.",
         "videoAria": "Eibert Draisma — one-minute interview highlights",
         "qa": [
-          ["Could you introduce yourself and your work?", "I’m a designer, inventor and artist. I develop workshop kits for science museums, work with glass and robotics, and teach design methodology."],
-          ["Which piece would you most like to share?", "I’d like to share the Battery Eaters. A battery that no longer powers a remote control can still have charge, and these small devices can run on those seemingly depleted batteries."],
-          ["What first inspired your interest in reuse?", "I was born in Zambia, where my parents taught. As a child I saw people repair and take apart products, sometimes turning them into something else. That got me thinking early about how to make products last."],
-          ["Do you start with an idea or a material?", "It depends. With glass I might begin by researching production techniques. Other times I start with a clear problem. In either case, good research saves time and improves the chances of making a high-quality product."],
-          ["What is often the hardest part of turning an idea into a product?", "Science museum workshops often have tight budgets. When I design DIY kits for children, the hardest part is often making them within the budget."],
-          ["Which project is your favorite right now?", "At the moment it’s a birdsong generator. After making a device that let children create frog calls, I wanted to try more realistic birdsong. It brings together software, electronics and visual design."],
-          ["Have you worked with Taiwanese designers before?", "Not yet. I’ve worked with manufacturers in Korea, Japan and China, and many components I use are made possible by technology from Taiwan."],
-          ["What creative plans are you looking forward to?", "I usually have several projects underway. At the time of the interview I was looking ahead to another glass exhibition and mentioned the Dutch National Glass Museum and Museum JAN as possibilities."],
-          ["What advice would you give young designers and artists?", "Try AI as a learning tool. It can help you explore unfamiliar areas, learn new skills and tackle problems that were once hard to solve on your own."],
-          ["What would interest you in a collaboration with Taiwanese designers?", "Audio, furniture, lighting or appliances could all be interesting. I care about making something attractive and useful that people form a bond with and want to repair when it stops working."]
+          [
+            "Could you introduce yourself and your work?",
+            "I’m a designer, inventor and artist. I develop workshop kits for science museums, work with glass and robotics, and teach design methodology."
+          ],
+          [
+            "Which piece would you most like to share?",
+            "I’d like to share the Battery Eaters. A battery that no longer powers a remote control can still have charge, and these small devices can run on those seemingly depleted batteries."
+          ],
+          [
+            "What first inspired your interest in reuse?",
+            "I was born in Zambia, where my parents taught. As a child I saw people repair and take apart products, sometimes turning them into something else. That got me thinking early about how to make products last."
+          ],
+          [
+            "Do you start with an idea or a material?",
+            "It depends. With glass I might begin by researching production techniques. Other times I start with a clear problem. In either case, good research saves time and improves the chances of making a high-quality product."
+          ],
+          [
+            "What is often the hardest part of turning an idea into a product?",
+            "Science museum workshops often have tight budgets. When I design DIY kits for children, the hardest part is often making them within the budget."
+          ],
+          [
+            "Which project is your favorite right now?",
+            "At the moment it’s a birdsong generator. After making a device that let children create frog calls, I wanted to try more realistic birdsong. It brings together software, electronics and visual design."
+          ],
+          [
+            "Have you worked with Taiwanese designers before?",
+            "Not yet. I’ve worked with manufacturers in Korea, Japan and China, and many components I use are made possible by technology from Taiwan."
+          ],
+          [
+            "What creative plans are you looking forward to?",
+            "I usually have several projects underway. At the time of the interview I was looking ahead to another glass exhibition and mentioned the Dutch National Glass Museum and Museum JAN as possibilities."
+          ],
+          [
+            "What advice would you give young designers and artists?",
+            "Try AI as a learning tool. It can help you explore unfamiliar areas, learn new skills and tackle problems that were once hard to solve on your own."
+          ],
+          [
+            "What would interest you in a collaboration with Taiwanese designers?",
+            "Audio, furniture, lighting or appliances could all be interesting. I care about making something attractive and useful that people form a bond with and want to repair when it stops working."
+          ]
         ],
         "people": [
           {
@@ -894,8 +1340,14 @@
         "expertise": "Interactive objects, electronics and mechanisms, glass design and science workshops.",
         "collaboration": "For museums, educators and brands developing interactive or long-lasting products.",
         "links": [
-          { "label": "Designer and project background", "url": "https://www.eibertdraisma.nl/about/" },
-          { "label": "Studio contact details", "url": "https://www.eibertdraisma.nl/contact/" }
+          {
+            "label": "Designer and project background",
+            "url": "https://www.eibertdraisma.nl/about/"
+          },
+          {
+            "label": "Studio contact details",
+            "url": "https://www.eibertdraisma.nl/contact/"
+          }
         ],
         "case": {
           "title": "Battery Eaters",
