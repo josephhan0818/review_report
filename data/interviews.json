@@ -15,7 +15,7 @@
     },
     "youtubeIntroId": "LrVFo8iEark",
     "youtubeIntroUrl": "https://youtu.be/LrVFo8iEark?si=yd5OsOcZhWIszTpj",
-    "version": "editorial-12",
+    "version": "editorial-13",
     "zh": {
       "title": "ReView RePort｜台灣 X 歐洲 永續設計資料庫",
       "description": "匯集歐洲、台灣永續設計師案例，讓永續設計領域更廣為人知。",
@@ -1020,18 +1020,18 @@
           }
         ],
         "case": {
-          "title": "Circular connections",
-          "beforeImg": "media/hch-network.jpg",
-          "afterImg": "media/event-after.jpg",
-          "beforeAlt": "HCH 活動中的知識交流",
-          "afterAlt": "HCH 活動中的夥伴交流",
-          "beforeLabel": "知識交流",
-          "afterLabel": "夥伴對話",
+          "title": "從橘子皮到精油、香氛與手工皂",
+          "beforeImg": "media/orange-peel-before.webp",
+          "afterImg": "media/orange-peel-after.webp",
+          "beforeAlt": "榨完汁的廢棄橘子皮（循環概念情境示意 · AI 生成）",
+          "afterAlt": "由橘子皮延伸出的天然精油、香氛與手工皂（循環概念情境示意 · AI 生成）",
+          "beforeLabel": "Before",
+          "afterLabel": "After",
           "isAiBefore": false,
-          "isNetwork": true,
-          "note": "左圖 HCH／Tomas Mutsaers，右圖 HCH 官網。兩張活動現場照片呈現跨國知識分享與產業夥伴對話。",
+          "isNetwork": false,
+          "note": "呼應訪談第 10 題中 Freek 分享的循環思維案例：將榨完汁、原本需付費清運的廢棄橘子皮，轉化為天然精油、香氛與手工皂等高價值產品。左右圖為依訪談內容製作的循環概念情境示意（AI 生成）。",
           "sourceUrl": "https://hollandcircularhotspot.nl/",
-          "sourceLabel": "查看 HCH 官方網站"
+          "sourceLabel": "探索 Holland Circular Hotspot 循環案例"
         }
       },
       "en": {
@@ -1124,18 +1124,18 @@
           }
         ],
         "case": {
-          "title": "Circular connections",
-          "beforeImg": "media/hch-network.jpg",
-          "afterImg": "media/event-after.jpg",
-          "beforeAlt": "Knowledge exchange at an HCH event",
-          "afterAlt": "Partners meeting at an HCH event",
-          "beforeLabel": "Knowledge exchange",
-          "afterLabel": "Partner dialogue",
+          "title": "From Orange Peels to Oils, Perfume & Soap",
+          "beforeImg": "media/orange-peel-before.webp",
+          "afterImg": "media/orange-peel-after.webp",
+          "beforeAlt": "Discarded squeezed orange peels (AI-generated editorial illustration)",
+          "afterAlt": "Natural citrus essential oil, perfume, and handmade soaps (AI-generated editorial illustration)",
+          "beforeLabel": "Before",
+          "afterLabel": "After",
           "isAiBefore": false,
-          "isNetwork": true,
-          "note": "Left photograph: HCH / Tomas Mutsaers. Right photograph: HCH website. Two perspectives on knowledge sharing and partner dialogue.",
+          "isNetwork": false,
+          "note": "Visualizing Freek’s circular mindset example from Q10: turning squeezed orange peels—ordinarily discarded at a cost—into essential oils, perfumes, and handmade soaps. Both images are AI-generated editorial illustrations.",
           "sourceUrl": "https://hollandcircularhotspot.nl/",
-          "sourceLabel": "Visit Holland Circular Hotspot"
+          "sourceLabel": "Explore Holland Circular Hotspot cases"
         }
       }
     },
