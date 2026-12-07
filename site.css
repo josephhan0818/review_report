@@ -9,6 +9,7 @@
   --line-strong: #b8b8b8;
   --page: 1180px;
   --gutter: max(24px, calc((100vw - var(--page)) / 2));
+  --font-brand: "Archivo", "Arial Black", "Helvetica Neue", sans-serif;
   --font-serif: "Newsreader", "Noto Serif TC", "Baskerville", "Times New Roman", serif;
   --font-sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
   font-family: var(--font-sans);
@@ -227,10 +228,13 @@ button, input {
 }
 
 .brand-name {
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  font-weight: 400;
+  font-family: var(--font-brand);
+  font-size: 1.05rem;
+  font-weight: 900;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125, "wght" 900;
   letter-spacing: -0.02em;
+  line-height: 1;
   color: var(--ink);
 }
 
@@ -270,11 +274,14 @@ button, input {
 
 .brand-line {
   display: block;
-  margin-bottom: 16px;
-  font-family: var(--font-serif);
-  font-size: clamp(2.3rem, 4.9vw, 4.35rem);
+  margin-bottom: 18px;
+  font-family: var(--font-brand);
+  font-size: clamp(2.1rem, 4.4vw, 3.85rem);
+  font-weight: 900;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125, "wght" 900;
   line-height: 1;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.025em;
   white-space: nowrap;
 }
 
@@ -1720,7 +1727,11 @@ button, input {
     padding-block: 11px;
   }
   .brand-name {
-    font-size: 1rem;
+    font-size: 0.92rem;
+  }
+  .brand-line {
+    font-size: clamp(1.65rem, 7.6vw, 2.4rem);
+    margin-bottom: 14px;
   }
   .site-nav {
     gap: 2px 14px;
