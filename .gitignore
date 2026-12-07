@@ -1,0 +1,17 @@
+# Local tooling & environment
+.netlify/
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Unused legacy media assets (replaced by optimized WebP / transparent PNG)
+media/trophy-before.png
+media/battery-before.png
+media/chair-before.png
+media/*-editorial.jpg
+media/pool-before.jpg
+media/review-report-logo.jpg
+media/city-after.webp
