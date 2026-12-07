@@ -1146,16 +1146,10 @@
       "coverImage": "media/eibert-draisma-cover.webp",
       "videos": {
         "full": {
-          "youtubeUrl": "",
+          "youtubeUrl": "https://youtu.be/o9Sd05MW6sI",
           "aspect": "16/9",
-          "titleZh": "Eibert Draisma 完整專訪",
-          "titleEn": "Eibert Draisma — Full Interview"
-        },
-        "short": {
-          "youtubeUrl": "",
-          "mp4": "media/eibert-draisma-short.mp4",
-          "poster": "media/eibert-draisma.jpg",
-          "aspect": "9/16"
+          "titleZh": "廢電池還能亮一年！荷蘭發明家的終身保固哲學｜Eibert Draisma｜ReView RePort 完整專訪",
+          "titleEn": "Eibert Draisma (Draisma Industriële Vormgeving) — Full Interview"
         }
       },
       "relatedPortrait": "media/eibert-draisma-portrait.jpg",
