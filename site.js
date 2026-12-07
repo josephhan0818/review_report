@@ -207,38 +207,6 @@
 
   document.querySelectorAll("[data-youtube]").forEach(initYoutubeLite);
 
-  // 4b. Interview video format switcher (Full YouTube Interview <-> 60s Highlight)
-  document.querySelectorAll("[data-video-switcher]").forEach(switcher => {
-    const tabs = [...switcher.querySelectorAll("[data-video-tab]")];
-    const panels = [...switcher.querySelectorAll("[data-video-panel]")];
-    if (!tabs.length || !panels.length) return;
-
-    tabs.forEach(tab => {
-      tab.addEventListener("click", () => {
-        const target = tab.dataset.videoTab;
-        tabs.forEach(t => {
-          const active = t === tab;
-          t.classList.toggle("is-active", active);
-          t.setAttribute("aria-selected", String(active));
-        });
-        panels.forEach(panel => {
-          const active = panel.dataset.videoPanel === target;
-          if (!active) {
-            // Pause any active HTML5 video and reset active YouTube iframe to stop audio cleanly
-            panel.querySelectorAll("video").forEach(v => v.pause());
-            panel.querySelectorAll("[data-youtube]").forEach(yt => {
-              if (yt.querySelector("iframe") && yt.dataset.posterHtml) {
-                yt.innerHTML = yt.dataset.posterHtml;
-                yt.style.cursor = "pointer";
-              }
-            });
-          }
-          panel.hidden = !active;
-        });
-      });
-    });
-  });
-
   // 5. Copy email button
   document.querySelectorAll("[data-copy-email]").forEach(btn => {
     btn.addEventListener("click", async () => {

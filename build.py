@@ -646,26 +646,6 @@ def render_interview(data: dict, item: dict, lang: str) -> str:
         full_video_title = full_cfg.get("titleZh" if lang == "zh" else "titleEn") or loc["headline"]
         full_yt_href = full_cfg.get("youtubeUrl") or f"https://youtu.be/{full_yt_id}"
         video_shortcut = f'<a href="#video-stage">{esc(ui["shortcuts"]["video"])}</a>'
-        tab_aria = "切換專訪影片版本" if lang == "zh" else "Switch interview video format"
-
-        tabs_html = ""
-        short_panel_html = ""
-        if has_short:
-            tabs_html = f"""        <div class="video-tabs" role="tablist" aria-label="{tab_aria}">
-          <button type="button" class="video-tab is-active" role="tab" aria-selected="true" data-video-tab="full">{esc(vui['tabFull'])} · YouTube</button>
-          <button type="button" class="video-tab" role="tab" aria-selected="false" data-video-tab="short">{esc(vui['tabShort'])}</button>
-        </div>"""
-            short_player = render_short_player(short_cfg, prefix, loc["videoAria"], vui["playShort"])
-            short_yt_footer = (
-                f'\n          <a class="text-cta" href="https://youtu.be/{short_yt_id}" target="_blank" rel="noopener noreferrer">{esc(vui["watchOnYoutube"])} ↗</a>'
-                if short_yt_id
-                else ""
-            )
-            short_panel_html = f"""        <div class="video-panel is-short-panel" data-video-panel="short" hidden>
-          <div class="short-stage-frame">
-            {short_player}
-          </div>{short_yt_footer}
-        </div>"""
 
         channel_link_html = ""
         if site.get("youtubeChannelUrl"):
@@ -710,20 +690,19 @@ def render_interview(data: dict, item: dict, lang: str) -> str:
         </nav>
       </div>
 
-      <section id="video-stage" class="video-cinema" data-video-switcher aria-label="{esc(full_video_title)}">
+      <section id="video-stage" class="video-cinema" aria-label="{esc(full_video_title)}">
         <div class="video-stage-bar">
-{tabs_html}
+          <span class="video-stage-label">{esc(vui['stageLabel'])}</span>
           <a class="text-cta" href="{esc(full_yt_href)}" target="_blank" rel="noopener noreferrer">{esc(vui['watchOnYoutube'])} <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="video-panel" data-video-panel="full">
+        <div class="video-panel">
           {render_youtube_lite(video_id=full_yt_id, title=full_video_title, aspect=full_cfg.get('aspect', '16/9'), play_caption=vui['playFull'], extra_class='is-cinema-player')}
           <p class="video-caption">{esc(full_video_title)}{channel_link_html}</p>
         </div>
-{short_panel_html}
       </section>
     </div>"""
     else:
-        short_player = render_short_player(short_cfg, prefix, loc["videoAria"], vui["playShort"])
+        short_player = render_short_player(short_cfg, prefix, loc["videoAria"], vui["playFull"])
         short_yt_note = (
             f'<a class="banner-yt-link" href="https://youtu.be/{short_yt_id}" target="_blank" rel="noopener noreferrer">{esc(vui["watchOnYoutube"])} ↗</a>'
             if short_yt_id

@@ -15,7 +15,7 @@
     },
     "youtubeIntroId": "LrVFo8iEark",
     "youtubeIntroUrl": "https://youtu.be/LrVFo8iEark?si=yd5OsOcZhWIszTpj",
-    "version": "editorial-10",
+    "version": "editorial-11",
     "zh": {
       "title": "ReView RePort｜台灣 X 歐洲 永續設計資料庫",
       "description": "匯集歐洲、台灣永續設計師案例，讓永續設計領域更廣為人知。",
@@ -116,10 +116,8 @@
           "case": "查看案例"
         },
         "videoUi": {
-          "tabFull": "完整專訪",
-          "tabShort": "60 秒精華",
+          "stageLabel": "完整專訪 · YouTube",
           "playFull": "播放完整專訪",
-          "playShort": "播放 60 秒精華",
           "watchOnYoutube": "在 YouTube 觀看",
           "fullBadge": "完整專訪",
           "subscribeChannel": "ReView RePort YouTube 頻道"
@@ -247,10 +245,8 @@
           "case": "Explore the project"
         },
         "videoUi": {
-          "tabFull": "Full Interview",
-          "tabShort": "60s Highlight",
+          "stageLabel": "Full Interview · YouTube",
           "playFull": "Play full interview",
-          "playShort": "Play 60s highlight",
           "watchOnYoutube": "Watch on YouTube",
           "fullBadge": "Full Interview",
           "subscribeChannel": "ReView RePort YouTube"
@@ -289,14 +285,8 @@
         "full": {
           "youtubeUrl": "https://youtu.be/8FrrmrBpCZw?si=lDYjZqthpmmb4xtL",
           "aspect": "16/9",
-          "titleZh": "把垃圾變精品，荷蘭設計師這樣賺！｜Casper van der Meer 完整專訪",
+          "titleZh": "把垃圾變精品，荷蘭設計師這樣賺！｜Casper van der Meer (Better Future Factory)｜ReView RePort 完整專訪",
           "titleEn": "Casper van der Meer (Better Future Factory) — Full Interview"
-        },
-        "short": {
-          "youtubeUrl": "",
-          "mp4": "media/better-future-factory-short.mp4",
-          "poster": "media/better-future-factory.jpg",
-          "aspect": "9/16"
         }
       },
       "relatedPortrait": "media/better-future-factory-portrait.jpg",
@@ -930,16 +920,10 @@
       "coverImage": "media/holland-circular-hotspot-cover.webp",
       "videos": {
         "full": {
-          "youtubeUrl": "",
+          "youtubeUrl": "https://youtu.be/kSCY2MmzrmY?si=8bO0U7uY9u2qhMYH",
           "aspect": "16/9",
-          "titleZh": "Holland Circular Hotspot 完整專訪",
-          "titleEn": "Holland Circular Hotspot — Full Interview"
-        },
-        "short": {
-          "youtubeUrl": "",
-          "mp4": "media/holland-circular-hotspot-short.mp4",
-          "poster": "media/holland-circular-hotspot.jpg",
-          "aspect": "9/16"
+          "titleZh": "花 150 年布局循環、點名台灣潛力！荷蘭推手的跨國實戰｜Freek & Vesna (Holland Circular Hotspot) 完整專訪",
+          "titleEn": "Freek van Eijk & Vesna Lavtizar (Holland Circular Hotspot) — Full Interview"
         }
       },
       "relatedPortrait": "media/holland-circular-hotspot-portrait.jpg",

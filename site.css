@@ -1179,39 +1179,16 @@ button, input {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px 20px;
+  padding-bottom: 10px;
   margin-bottom: 14px;
+  border-bottom: 1px solid var(--line);
 }
 
-.video-tabs {
-  display: inline-flex;
-  border: 1px solid var(--ink);
-  border-radius: 0;
-  background: var(--bg);
-}
-
-.video-tab {
-  min-height: 36px;
-  padding: 0 16px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--muted);
+.video-stage-label {
   font-size: 0.84rem;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.video-tab + .video-tab {
-  border-left: 1px solid var(--line);
-}
-
-.video-tab:hover {
+  font-weight: 600;
+  letter-spacing: 0.03em;
   color: var(--ink);
-}
-
-.video-tab.is-active {
-  background: var(--ink);
-  color: #ffffff;
 }
 
 .youtube-lite.is-cinema-player {
@@ -1227,32 +1204,6 @@ button, input {
 
 .video-caption a {
   color: var(--ink);
-}
-
-.is-short-panel {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 28px 20px;
-  background: var(--wash);
-  border: 1px solid var(--line);
-  border-radius: 0;
-  gap: 14px;
-}
-
-.short-stage-frame {
-  width: min(100%, 330px);
-  border-radius: 0;
-  overflow: hidden;
-  background: #111111;
-}
-
-.short-stage-frame video {
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  max-height: 64svh;
-  object-fit: contain;
-  background: #111111;
 }
 
 /* Ten Questions & Pull Quote */
