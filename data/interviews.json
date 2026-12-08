@@ -486,16 +486,10 @@
       "coverImage": "media/tijn-van-orsouw-cover.webp",
       "videos": {
         "full": {
-          "youtubeUrl": "",
+          "youtubeUrl": "https://youtu.be/Xb3N96sPHLA",
           "aspect": "16/9",
-          "titleZh": "Tijn van Orsouw 完整專訪",
+          "titleZh": "不從零開始設計！讓舊木椅與企業廢料重生，荷蘭設計師談台灣製造與Tytotems｜Tijn van Orsouw｜ReView RePort 完整專訪",
           "titleEn": "Tijn van Orsouw — Full Interview"
-        },
-        "short": {
-          "youtubeUrl": "",
-          "mp4": "media/tijn-van-orsouw-short.mp4?v=tijn3-20261123",
-          "poster": "media/tijn-van-orsouw.jpg",
-          "aspect": "9/16"
         }
       },
       "relatedPortrait": "media/tijn-van-orsouw-portrait.jpg",
